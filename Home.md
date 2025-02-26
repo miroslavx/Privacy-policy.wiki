@@ -1,6 +1,6 @@
 # Oigused.py - Privaatsuspoliitika Generaator
 -[Koodi-struktur](https://github.com/miroslavx/Privacy-policy/wiki/Koodi-struktur)
--[](https://github.com/miroslavx/Privacy-policy/wiki/GDPR%E2%80%90i-n%C3%B5uded)
+-[GDPR](https://github.com/miroslavx/Privacy-policy/wiki/GDPR%E2%80%90i-n%C3%B5uded)
 
 ## Detailne ülevaade
 "Oigused.py" on spetsiaalselt loodud Pythoni rakendus, mis aitab ettevõtetel luua professionaalseid, seadustele vastavaid privaatsuspoliitika dokumente. Programm on loodud eelkõige Eesti ettevõtete vajadusi silmas pidades ning on täielikult eestikeelne. Tarkvara arvestab Euroopa Liidu isikuandmete kaitse üldmääruse (GDPR) nõudeid ja aitab ettevõtetel täita oma juriidilisi kohustusi andmekaitse valdkonnas.
